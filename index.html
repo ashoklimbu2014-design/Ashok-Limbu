@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ashok Limbu - Personal Website</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f6f8;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #005f73;
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    header img {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      border: 3px solid #fff;
+      margin-bottom: 1rem;
+    }
+
+    section {
+      max-width: 800px;
+      margin: 2rem auto;
+      background: #fff;
+      padding: 2rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    h1, h2 {
+      color: #005f73;
+    }
+
+    ul {
+      list-style-type: square;
+      margin-left: 1.5rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      background-color: #005f73;
+      color: #fff;
+      margin-top: 2rem;
+    }
+
+    a {
+      color: #0a9396;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.5rem 1rem;
+      background-color: #0a9396;
+      color: white;
+      border-radius: 5px;
+      text-decoration: none;
+      margin-top: 0.5rem;
+    }
+
+    .btn:hover {
+      background-color: #028090;
+    }
+
+    .values span {
+      display: inline-block;
+      background-color: #94d2bd;
+      color: #004b3b;
+      padding: 0.3rem 0.6rem;
+      margin: 0.3rem;
+      border-radius: 4px;
+      font-weight: bold;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="image.jpg" alt="Ashok Limbu's Profile Picture" />
+    <h1>Ashok Limbu</h1>
+    <p>Laligurans-8, Tehrathum | Government Job Holder</p>
+  </header>
+
+  <section>
+    <h2>Achievements</h2>
+    <ul>
+      <li>1k Subscriber</li>
+      <li>17+ Years of Work Experience</li>
+    </ul>
+
+    <h2>My Core Values</h2>
+    <div class="values">
+      <span>Transparent</span>
+      <span>Collaborative</span>
+      <span>Integrity</span>
+      <span>Accountability</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>About Me</h2>
+    <p>
+      I am working in a government job in Nepal. I love helping co-workers understand new 
+      technology related to the government accounting sector and sharing other technology-based ideas.
+    </p>
+    <p>
+      I also run a YouTube channel named <strong>Ashok Limbu</strong>, where I help co-workers learn about 
+      technology in computers and networking, as well as share valuable insights about financial management.
+    </p>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:ashok.limbu2014@gmail.com"><strong>ashok.limbu2014@gmail.com</strong></a></p>
+    <p>YouTube: <a href="https://www.youtube.com/@AshokLimbu" target="_blank">Visit My YouTube Channel</a></p>
+
+    <button class="btn" id="greetBtn">Say Hello 👋</button>
+  </section>
+
+  <footer>
+    <p>&copy; 2024 Ashok Limbu. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById("greetBtn").addEventListener("click", function() {
+      alert("Hello! Thank you for visiting Ashok Limbu’s website.");
+    });
+  </script>
+
+</body>
+</html>
